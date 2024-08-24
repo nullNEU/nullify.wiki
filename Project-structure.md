@@ -21,10 +21,37 @@ The directory structure of the project ([according to Hugo specifications](https
 
 - `content/` [Read more](https://gohugo.io/content-management/organization/)
 
+   This directory is the single source (or aims to be) of truth for all data displayed on the website.
+
+   Currently, the following sub-directories are present:
+   - `blog/` Spells out blog entries
+   - `careers/` Content related to the open positions in the club
+   - `events/` Content related to all events of the club
+   - `privacy-policy/` Spells out the privacy policy
+   - `projects/` Content related to the projects of the club
+   - `team/` Content related to the team members
+
 - `assets/` [Read more](https://gohugo.io/hugo-pipes/introduction/)
+
+   This directory serves all the CSS files associated with the website. The files present are `careers.css`, `events.css`, `footer.css`, `header.css`, `home.css`, `index.css`, and `team.css`.
 
 - `archetypes/` [Read more](https://gohugo.io/content-management/archetypes/)
 
+   This directory hosts files that serve as templates when adding new files to any subdirectory in `content/`. 
+
+   Currently, there are only three kinds of markdown data files used in the website. They correspond to the following template files:
+   - `careers.md` Corresponds to any file added to the `careers/` directory
+   - `events.md` Corresponds to any file added to the `events/` directory
+   - `default.md` Corresponds to any other content file
+
 - `static/`
+   
+   This directory contains all images and files served publicly by the website. Each item resolves to a path relative to `/`, i.e. a file with the path `static/images/null_logo.svg` can be found at `nullneu.pages.dev/images/null_logo.svg`.
+   
+   Currently, the following sub-directories are present:
+   - `company-logos/` Contains company logos of speakers who have been invited to null events
+   - `icons/` Contains all icons used in the website
+   - `images/` Contains all images used in the website
+   - `team/` Contains images of all team members
 
 

@@ -1,0 +1,1 @@
+This section describes in detail the structure of the codebase.

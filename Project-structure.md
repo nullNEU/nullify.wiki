@@ -2,7 +2,8 @@ This section describes the structure of the codebase.
 
 The directory structure of the project ([according to Hugo specifications](https://gohugo.io/getting-started/directory-structure/)) and its various components are explained briefly below:
 
-- `layouts/` [Read more](https://gohugo.io/templates/)
+### Layouts and partials
+`layouts/` | [Read more](https://gohugo.io/templates/)
 
    This directory contains all `.html` files that provide layout to the website. It is organised into sub-directories according to Hugo's file system rules and contain one directory for every page of the website (except the `404` page and the landing page which are in their own individual pages).
 
@@ -19,7 +20,8 @@ The directory structure of the project ([according to Hugo specifications](https
 
    Additionally, there is a `partials/` directory that contains reusable chunks of `html`.
 
-- `content/` [Read more](https://gohugo.io/content-management/organization/)
+### Markdown files and content 
+`content/` | [Read more](https://gohugo.io/content-management/organization/)
 
    This directory is the single source (or aims to be) of truth for all data displayed on the website.
 
@@ -31,11 +33,13 @@ The directory structure of the project ([according to Hugo specifications](https
    - `projects/` Content related to the projects of the club
    - `team/` Content related to the team members
 
-- `assets/` [Read more](https://gohugo.io/hugo-pipes/introduction/)
+### Styling files
+`assets/` | [Read more](https://gohugo.io/hugo-pipes/introduction/)
 
    This directory serves all the CSS files associated with the website. The files present are `careers.css`, `events.css`, `footer.css`, `header.css`, `home.css`, `index.css`, and `team.css`.
 
-- `archetypes/` [Read more](https://gohugo.io/content-management/archetypes/)
+### Content formatting
+`archetypes/` | [Read more](https://gohugo.io/content-management/archetypes/)
 
    This directory hosts files that serve as templates when adding new files to any subdirectory in `content/`. 
 
@@ -44,7 +48,8 @@ The directory structure of the project ([according to Hugo specifications](https
    - `events.md` Corresponds to any file added to the `events/` directory
    - `default.md` Corresponds to any other content file
 
-- `static/`
+### Static files
+`static/`
    
    This directory contains all images and files served publicly by the website. Each item resolves to a path relative to `/`, i.e. a file with the path `static/images/null_logo.svg` can be found at `nullneu.pages.dev/images/null_logo.svg`.
    
